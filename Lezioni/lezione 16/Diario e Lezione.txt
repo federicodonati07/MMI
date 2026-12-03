@@ -1,0 +1,1 @@
+Martedì 1 Dicembre: Definizioni ricorsive. Dimostrazioni per induzione su successioni ricorsive. Induzione strutturale.
