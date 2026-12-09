@@ -1,0 +1,1 @@
+Giovedì 3 Dicembre: Induzione strutturale. Definizioni per ricorsione su strutture ricorsive. Stringhe, alberi binari.
